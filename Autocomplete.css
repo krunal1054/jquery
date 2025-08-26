@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+.ui-widget {
+  margin: 20px 0;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}

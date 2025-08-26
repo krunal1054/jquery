@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+.widget {
+  margin-bottom: 30px;
+}
+
+.widget h1, h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
